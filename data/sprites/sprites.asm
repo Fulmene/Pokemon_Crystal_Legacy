@@ -41,8 +41,8 @@ OverworldSprites:
 	overworld_sprite ErikaSpriteGFX, 12, WALKING_SPRITE, PAL_OW_GREEN
 	overworld_sprite KogaSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BROWN
 	overworld_sprite SabrinaSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
-	overworld_sprite CooltrainerMSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
-	overworld_sprite CooltrainerFSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
+	overworld_sprite CooltrainerMSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
+	overworld_sprite CooltrainerFSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite BugCatcherSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite TwinSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite YoungsterSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
@@ -118,4 +118,13 @@ OverworldSprites:
 	overworld_sprite RattataOverworldSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite ChrisSurfSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite KrisSurfSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
+	overworld_sprite SchoolboySpriteGFX, 12, WALKING_SPRITE, PAL_OW_GREEN
+	overworld_sprite CuteGirlSpriteGFX, 12, WALKING_SPRITE, PAL_OW_GREEN
+	overworld_sprite ChildSpriteGFX, 12, WALKING_SPRITE, PAL_OW_GREEN
+	overworld_sprite SchoolgirlSpriteGFX, 12, WALKING_SPRITE, PAL_OW_PINK
+	overworld_sprite FatGuySpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
+	overworld_sprite MatronSpriteGFX, 12, WALKING_SPRITE, PAL_OW_PINK
+	overworld_sprite CoolDudeSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
+	overworld_sprite BirdKeeperSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
+	overworld_sprite PsychicSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	assert_table_length NUM_OVERWORLD_SPRITES

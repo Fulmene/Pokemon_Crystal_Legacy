@@ -113,10 +113,19 @@
 	const SPRITE_RATTATA_OVERWORLD ; 6e
 	const SPRITE_CHRIS_SURF ; 6f
 	const SPRITE_KRIS_SURF ; 70
+	const SPRITE_SCHOOLBOY ; 71, formerly youngster
+	const SPRITE_CUTE_GIRL ; 72, formerly lass
+	const SPRITE_CHILD ; 73, formerly bug catcher
+	const SPRITE_SCHOOLGIRL ; 74, formerly twin
+	const SPRITE_FAT_GUY ; 75, formerly fisher
+	const SPRITE_MATRON ; 76, formerly pokefan_f
+	const SPRITE_COOL_DUDE ; 77, formerly cooltrainer_m
+	const SPRITE_BIRD_KEEPER ; 78
+	const SPRITE_PSYCHIC ; 79
 NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)
-	const_next $80
+	const_next $88
 SPRITE_POKEMON EQU const_value
 	const SPRITE_UNOWN ; 80
 	const SPRITE_GEODUDE ; 81
@@ -179,26 +188,28 @@ SPRITE_POKEMON EQU const_value
 	const SPRITE_AMPHAROS
 	const SPRITE_SENTRET
 	const SPRITE_MEW
-	const SPRITE_KANGASKHAN
+	const SPRITE_KANGASKHAN ; cb
 NUM_POKEMON_SPRITES EQU const_value - SPRITE_POKEMON
 
 ; special GetMonSprite values (see engine/overworld/overworld.asm)
-	const_next $e0
-	const SPRITE_DAY_CARE_MON_1 ; e0
-	const SPRITE_DAY_CARE_MON_2 ; e1
+	const_next $d0
+	const SPRITE_DAY_CARE_MON_1 ; d0
+	const SPRITE_DAY_CARE_MON_2 ; d1
 
 ; wVariableSprites indexes (see wram.asm)
-	const_next $f0
+	const_next $e0
 SPRITE_VARS EQU const_value
-	const SPRITE_CONSOLE ; f0
-	const SPRITE_DOLL_1 ; f1
-	const SPRITE_DOLL_2 ; f2
-	const SPRITE_BIG_DOLL ; f3
-	const SPRITE_FUCHSIA_GYM_1 ; f7
-	const SPRITE_FUCHSIA_GYM_2 ; f8
-	const SPRITE_FUCHSIA_GYM_3 ; f9
-	const SPRITE_FUCHSIA_GYM_4 ; fa
-	const SPRITE_COPYCAT ; fb
-	const SPRITE_JANINE_IMPERSONATOR ; fc
-	const SPRITE_RADIOTOWER_GIOVANNI
-	const SPRITE_TRAINER_HOUSE_PKMN_TRAINER
+	const SPRITE_CONSOLE ; e0
+	const SPRITE_DOLL_1 ; e1
+	const SPRITE_DOLL_2 ; e2
+	const SPRITE_BIG_DOLL ; e3
+	const SPRITE_FUCHSIA_GYM_1 ; e7
+	const SPRITE_FUCHSIA_GYM_2 ; e8
+	const SPRITE_FUCHSIA_GYM_3 ; e9
+	const SPRITE_FUCHSIA_GYM_4 ; ea
+	const SPRITE_COPYCAT ; eb
+	const SPRITE_JANINE_IMPERSONATOR ; ec
+	const SPRITE_RADIOTOWER_GIOVANNI ; ed
+	const SPRITE_TRAINER_HOUSE_PKMN_TRAINER ; ee
+	const SPRITE_SILVER_NEWBARK ; ef
+	const SPRITE_GUIDE_GENT ; f0
