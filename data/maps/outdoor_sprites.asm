@@ -160,16 +160,18 @@ VioletGroupSprites:
 ; Route32, Route35, Route36, Route37, VioletCity
 EcruteakGroupSprites:
 ; EcruteakCity
-	db SPRITE_FISHER
+	db SPRITE_FAT_GUY
 	db SPRITE_LASS
-	db SPRITE_OFFICER
 	db SPRITE_GRAMPS
 	db SPRITE_YOUNGSTER
-	db SPRITE_COOLTRAINER_M
-	db SPRITE_BUG_CATCHER
-	db SPRITE_SUPER_NERD
 	db SPRITE_TWIN
-	; 8 of max 9 walking sprites
+	db SPRITE_SCHOOLBOY
+	db SPRITE_CAMPER
+	db SPRITE_BIRD_KEEPER
+	db SPRITE_PSYCHIC
+	; 9 of max 9 walking sprites
+	db SPRITE_FISHER
+	db SPRITE_PICNICKER
 	db SPRITE_SUDOWOODO
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE

@@ -122,11 +122,13 @@
 	const SPRITE_COOL_DUDE ; 77, formerly cooltrainer_m
 	const SPRITE_BIRD_KEEPER ; 78
 	const SPRITE_PSYCHIC ; 79
-	const SPRITE_HIKER ; 80
+	const SPRITE_HIKER ; 7a
+	const SPRITE_CAMPER ; 7b
+	const SPRITE_PICNICKER ; 7c
 NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)
-	const_next $88
+	const_next $90
 SPRITE_POKEMON EQU const_value
 	const SPRITE_UNOWN ; 80
 	const SPRITE_GEODUDE ; 81
@@ -189,13 +191,13 @@ SPRITE_POKEMON EQU const_value
 	const SPRITE_AMPHAROS
 	const SPRITE_SENTRET
 	const SPRITE_MEW
-	const SPRITE_KANGASKHAN ; cb
+	const SPRITE_KANGASKHAN ; d3
 NUM_POKEMON_SPRITES EQU const_value - SPRITE_POKEMON
 
 ; special GetMonSprite values (see engine/overworld/overworld.asm)
-	const_next $d0
-	const SPRITE_DAY_CARE_MON_1 ; d0
-	const SPRITE_DAY_CARE_MON_2 ; d1
+	const_next $d8
+	const SPRITE_DAY_CARE_MON_1 ; d8
+	const SPRITE_DAY_CARE_MON_2 ; d9
 
 ; wVariableSprites indexes (see wram.asm)
 	const_next $e0
