@@ -123,11 +123,13 @@ OverworldSprites:
 	overworld_sprite ChildSpriteGFX, 12, WALKING_SPRITE, PAL_OW_GREEN
 	overworld_sprite SchoolgirlSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite FatGuySpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
-	overworld_sprite MatronSpriteGFX, 12, WALKING_SPRITE, PAL_OW_PINK
+	overworld_sprite MatronSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite CoolDudeSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite BirdKeeperSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite PsychicSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite HikerSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite CamperSpriteGFX, 12, WALKING_SPRITE, PAL_OW_GREEN
 	overworld_sprite PicnickerSpriteGFX, 12, WALKING_SPRITE, PAL_OW_GREEN
+	overworld_sprite PokemaniacSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
+	overworld_sprite FirebreatherSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	assert_table_length NUM_OVERWORLD_SPRITES

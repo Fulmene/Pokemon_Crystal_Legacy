@@ -125,6 +125,8 @@
 	const SPRITE_HIKER ; 7a
 	const SPRITE_CAMPER ; 7b
 	const SPRITE_PICNICKER ; 7c
+	const SPRITE_POKEMANIAC ; 7d
+	const SPRITE_FIREBREATHER ; 7e
 NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)
