@@ -122,6 +122,7 @@
 	const SPRITE_COOL_DUDE ; 77, formerly cooltrainer_m
 	const SPRITE_BIRD_KEEPER ; 78
 	const SPRITE_PSYCHIC ; 79
+	const SPRITE_HIKER ; 80
 NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)

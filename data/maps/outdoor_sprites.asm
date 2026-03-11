@@ -180,15 +180,15 @@ AzaleaGroupSprites:
 ; Route33, AzaleaTown
 	db SPRITE_GRAMPS
 	db SPRITE_YOUNGSTER
-	db SPRITE_POKEFAN_M
-	db SPRITE_TEACHER
 	db SPRITE_ROCKET
 	db SPRITE_SILVER
 	db SPRITE_LASS
+	db SPRITE_HIKER
+	db SPRITE_POKEFAN_F
 	; 7 of max 9 walking sprites
+	db SPRITE_KURT
 	db SPRITE_FRUIT_TREE
 	db SPRITE_SLOWPOKE
-	db SPRITE_KURT
 	db 0 ; end
 
 GoldenrodGroupSprites:
