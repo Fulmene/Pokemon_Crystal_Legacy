@@ -150,7 +150,7 @@ CherrygroveGroupSprites:
 	db SPRITE_FISHER
 	; max 9 of 9 walking sprites
 	db SPRITE_COOL_DUDE
-	db SPRITE_TEACHER
+	db SPRITE_CUTE_GIRL
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
 	db 0 ; end
