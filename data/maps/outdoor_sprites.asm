@@ -181,7 +181,7 @@ AzaleaGroupSprites:
 	db SPRITE_YOUNGSTER
 	db SPRITE_ROCKET
 	db SPRITE_SILVER
-	db SPRITE_LASS
+	db SPRITE_CUTE_GIRL
 	db SPRITE_HIKER
 	db SPRITE_POKEFAN_F
 	; 7 of max 9 walking sprites
@@ -194,12 +194,15 @@ GoldenrodGroupSprites:
 ; Route34, GoldenrodCity
 	db SPRITE_GRAMPS
 	db SPRITE_YOUNGSTER
-	db SPRITE_OFFICER
+	db SPRITE_CAMPER
+	dp SPRITE_PICNICKER
 	db SPRITE_POKEFAN_M
 	db SPRITE_COOLTRAINER_F
 	db SPRITE_ROCKET
 	db SPRITE_LASS
-	; 7 of max 9 walking sprites
+	db SPRITE_TEACHER
+	; 9 of max 9 walking sprites
+	db SPRITE_OFFICER
 	db SPRITE_DAY_CARE_MON_1
 	db SPRITE_DAY_CARE_MON_2
 	db SPRITE_POKE_BALL

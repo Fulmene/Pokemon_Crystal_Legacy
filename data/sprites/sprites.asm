@@ -119,7 +119,7 @@ OverworldSprites:
 	overworld_sprite ChrisSurfSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite KrisSurfSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite SchoolboySpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
-	overworld_sprite CuteGirlSpriteGFX, 12, WALKING_SPRITE, PAL_OW_GREEN
+	overworld_sprite CuteGirlSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite ChildSpriteGFX, 12, WALKING_SPRITE, PAL_OW_GREEN
 	overworld_sprite SchoolgirlSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite FatGuySpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
@@ -133,4 +133,5 @@ OverworldSprites:
 	overworld_sprite PokemaniacSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite FirebreatherSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite FarfetchdOverworldSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BROWN
+	overworld_sprite BurglarSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	assert_table_length NUM_OVERWORLD_SPRITES
