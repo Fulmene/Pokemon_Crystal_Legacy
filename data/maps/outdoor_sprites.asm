@@ -228,15 +228,15 @@ OlivineGroupSprites:
 ; Route38, Route39, OlivineCity
 CianwoodGroupSprites:
 ; Route40, Route41, CianwoodCity, BattleTowerOutside
-	db SPRITE_SILVER
+	db SPRITE_SILVER_SWIMMER ; variable sprite: becomes SPRITE_SILVER and SPRITE_SWIMMER_GUY
 	db SPRITE_LASS
 	db SPRITE_BEAUTY
 	db SPRITE_SAILOR
 	db SPRITE_POKEFAN_M
 	db SPRITE_POKEFAN_F
-	db SPRITE_SWIMMER_GUY
 	db SPRITE_SWIMMER_GIRL
 	db SPRITE_EUSINE
+	db SPRITE_CUTE_GIRL
 	; 9 of max 9 walking sprites
 	db SPRITE_SCHOOLBOY
 	db SPRITE_PSYCHIC
