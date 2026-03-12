@@ -105,8 +105,8 @@ VermilionGroupSprites:
 
 CeladonGroupSprites:
 ; Route7, Route16, Route17, CeladonCity
-	db SPRITE_FISHER
-	db SPRITE_TEACHER
+	db SPRITE_FAT_GUY
+	db SPRITE_POKEFAN_F
 	db SPRITE_GRAMPS
 	db SPRITE_YOUNGSTER
 	db SPRITE_LASS
