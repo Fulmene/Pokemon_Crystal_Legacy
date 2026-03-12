@@ -129,6 +129,7 @@
 	const SPRITE_FIREBREATHER ; 7e
 	const SPRITE_FARFETCH_D_OVERWORLD ; 7f
 	const SPRITE_BURGLAR ; 80
+	const SPRITE_JUGGLER ; 81
 NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)

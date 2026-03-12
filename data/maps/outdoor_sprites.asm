@@ -30,6 +30,7 @@ OutdoorSprites:
 	dw NewBarkGroupSprites
 	dw SaffronGroupSprites
 	dw CherrygroveGroupSprites
+	dw Route35GroupSprites
 	assert_table_length NUM_MAP_GROUPS
 
 ; Route1 and ViridianCity are connected
@@ -154,7 +155,7 @@ CherrygroveGroupSprites:
 
 ; Route37 and EcruteakCity are connected
 VioletGroupSprites:
-; Route32, Route35, Route36, Route37, VioletCity
+; Route32, Route36, Route37, VioletCity
 EcruteakGroupSprites:
 ; EcruteakCity
 	db SPRITE_FAT_GUY
@@ -206,6 +207,20 @@ GoldenrodGroupSprites:
 	db SPRITE_DAY_CARE_MON_1
 	db SPRITE_DAY_CARE_MON_2
 	db SPRITE_POKE_BALL
+	db 0 ; end
+
+Route35GroupSprites:
+; Route35
+	db SPRITE_CAMPER
+	db SPRITE_PICNICKER
+	db SPRITE_BIRD_KEEPER
+	db SPRITE_FIREBREATHER
+	db SPRITE_BUG_CATCHER
+	db SPRITE_JUGGLER
+	db SPRITE_OFFICER
+	; 7 of max 9 walking sprites
+	db SPRITE_POKE_BALL
+	db SPRITE_FRUIT_TREE
 	db 0 ; end
 
 ; OlivineCity and Route40 are connected

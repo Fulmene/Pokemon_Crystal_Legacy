@@ -26,6 +26,7 @@ MapGroupNum_Names::
 	dw New_Bark_Map_Names
 	dw Saffron_Map_Names
 	dw Cherrygrove_Map_Names
+	dw Route35_Map_Names
 	assert_table_length NUM_MAP_GROUPS
 
 GetMapGroupNum_Name::
@@ -266,7 +267,6 @@ Lake_of_Rage_Map_Names: ;newgroup LAKE_OF_RAGE
 Violet_Map_Names: ;newgroup VIOLET
 	table_width 2, Violet_Map_Names                                               ; 10
 	dw Violet_Map_Name1 ; map_const ROUTE_32,;  1
-	dw Violet_Map_Name2 ; map_const ROUTE_35,;  2
 	dw Violet_Map_Name3 ; map_const ROUTE_36,;  3
 	dw Violet_Map_Name4 ; map_const ROUTE_37,;  4
 	dw Violet_Map_Name5 ; map_const VIOLET_CITY ; 5
@@ -278,8 +278,6 @@ Violet_Map_Names: ;newgroup VIOLET
 	dw Violet_Map_Name11 ; map_const VIOLET_KYLES_HOUSE ; 11
 	dw Violet_Map_Name12 ; map_const ROUTE_32_RUINS_OF_ALPH_GATE ; 12
 	dw Violet_Map_Name13 ; map_const ROUTE_32_POKECENTER_1F ; 13
-	dw Violet_Map_Name14 ; map_const ROUTE_35_GOLDENROD_GATE ; 14
-	dw Violet_Map_Name15 ; map_const ROUTE_35_NATIONAL_PARK_GATE ; 15
 	dw Violet_Map_Name16 ; map_const ROUTE_36_RUINS_OF_ALPH_GATE ; 16
 	dw Violet_Map_Name17 ; map_const ROUTE_36_NATIONAL_PARK_GATE ; 17
 	assert_table_length NUM_VIOLET_MAPS
@@ -553,6 +551,14 @@ Cherrygrove_Map_Names:
 	dw Cherrygrove_Map_Name10 ; map_const MR_POKEMONS_HOUSE ; 10
 	dw Cherrygrove_Map_Name11 ; map_const ROUTE_31_VIOLET_GATE ; 11
 	assert_table_length NUM_CHERRYGROVE_MAPS
+
+	; ROUTE_35, 27
+Route35_Map_Names:
+	table_width 2, Route35_Map_Names
+	dw Violet_Map_Name2 ; map_const ROUTE_35,;  1
+	dw Violet_Map_Name14 ; map_const ROUTE_35_GOLDENROD_GATE ; 2
+	dw Violet_Map_Name15 ; map_const ROUTE_35_NATIONAL_PARK_GATE ; 3
+	assert_table_length NUM_ROUTE_35_MAPS
 
 ; MAX LENGTH: 17
 Olivine_Map_Name1: ; map_const OLIVINE_POKECENTER_1F ;  1
