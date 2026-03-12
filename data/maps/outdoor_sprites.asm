@@ -158,7 +158,7 @@ VioletGroupSprites:
 EcruteakGroupSprites:
 ; EcruteakCity
 	db SPRITE_FAT_GUY
-	db SPRITE_LASS
+	db SPRITE_CUTE_GIRL
 	db SPRITE_GRAMPS
 	db SPRITE_YOUNGSTER
 	db SPRITE_TWIN
