@@ -137,4 +137,5 @@ OverworldSprites:
 	overworld_sprite JugglerSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite BoarderSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite SkierSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
+	overworld_sprite ArianaSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	assert_table_length NUM_OVERWORLD_SPRITES

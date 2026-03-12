@@ -132,6 +132,7 @@
 	const SPRITE_JUGGLER ; 81
 	const SPRITE_BOARDER ; 82
 	const SPRITE_SKIER ; 83
+	const SPRITE_ARIANA ; 84
 NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)
