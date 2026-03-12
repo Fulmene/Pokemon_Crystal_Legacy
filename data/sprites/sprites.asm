@@ -135,4 +135,6 @@ OverworldSprites:
 	overworld_sprite FarfetchdOverworldSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BROWN
 	overworld_sprite BurglarSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite JugglerSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
+	overworld_sprite BoarderSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
+	overworld_sprite SkierSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	assert_table_length NUM_OVERWORLD_SPRITES
