@@ -124,12 +124,14 @@ FuchsiaGroupSprites:
 ; Route13, Route14, Route15, Route18, FuchsiaCity
 	db SPRITE_POKEFAN_M
 	db SPRITE_GRAMPS
-	db SPRITE_YOUNGSTER
+	db SPRITE_BIRD_KEEPER
 	db SPRITE_FISHER
 	db SPRITE_TEACHER
 	db SPRITE_SUPER_NERD
 	db SPRITE_BIKER
-	; 7 of max 9 walking sprites
+	db SPRITE_HIKER
+	db SPRITE_SCHOOLBOY
+	; 9 of max 9 walking sprites
 	db SPRITE_POKE_BALL
 	db SPRITE_FRUIT_TREE
 	db SPRITE_BIG_SNORLAX
