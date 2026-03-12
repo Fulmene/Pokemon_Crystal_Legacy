@@ -15,7 +15,6 @@ VioletNicknameSpeechHouseLassScript:
 	jumptextfaceplayer VioletNicknameSpeechHouseLassText
 
 VioletNicknameSpeechHouseBirdScript:
-	faceplayer
 	opentext
 	writetext VioletNicknameSpeechHouseBirdText
 	cry PIDGEY
