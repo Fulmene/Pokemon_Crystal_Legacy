@@ -84,6 +84,7 @@ CherrygroveCityGuideGent:
 	playsound SFX_ENTER_DOOR
 	disappear CHERRYGROVECITY_GRAMPS
 	variablesprite SPRITE_GUIDE_GENT, SPRITE_RATTATA_OVERWORLD
+	special LoadUsedSpritesGFX
 	clearevent EVENT_GUIDE_GENT_VISIBLE_IN_CHERRYGROVE
 	setscene SCENE_CHERRYGROVECITY_NOTHING
 	waitsfx
