@@ -142,6 +142,12 @@ LoadUsedSpritesGFX:
 	call LoadMiscTiles
 	ret
 
+LoadUsedWalkingSpritesGFX:
+	ld a, MAPCALLBACK_SPRITES
+	call RunMapCallback
+	call GetUsedWalkingSprites
+	ret
+
 LoadMiscTiles:
 	ld a, [wSpriteFlags]
 	bit 6, a
@@ -447,6 +453,42 @@ GetSpriteLength:
 GetUsedSprites:
 	ld hl, wUsedSprites
 	ld c, SPRITE_GFX_LIST_CAPACITY
+
+.loop
+	ld a, [wSpriteFlags]
+	res 5, a
+	ld [wSpriteFlags], a
+
+	ld a, [hli]
+	and a
+	jr z, .done
+	ldh [hUsedSpriteIndex], a
+
+	ld a, [hli]
+	ldh [hUsedSpriteTile], a
+
+	bit 7, a
+	jr z, .dont_set
+
+	ld a, [wSpriteFlags]
+	set 5, a ; load VBank0
+	ld [wSpriteFlags], a
+
+.dont_set
+	push bc
+	push hl
+	call GetUsedSprite
+	pop hl
+	pop bc
+	dec c
+	jr nz, .loop
+
+.done
+	ret
+
+GetUsedWalkingSprites:
+	ld hl, wUsedSprites
+	ld c, 5
 
 .loop
 	ld a, [wSpriteFlags]

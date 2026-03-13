@@ -108,6 +108,7 @@ SpecialsPointers::
 	add_special RandomPhoneWildMon
 	add_special RandomPhoneMon
 	add_special LoadUsedSpritesGFX
+	add_special LoadUsedWalkingSpritesGFX
 	add_special PlaySlowCry
 	add_special SnorlaxAwake
 	add_special OlderHaircutBrother
