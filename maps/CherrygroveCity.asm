@@ -380,7 +380,8 @@ GuideGentIntroText:
 
 	para "I can teach you a"
 	line "few things."
-	cont "Follow me!"
+
+	para "Follow me!"
 	done
 
 GuideGentTourText1:
