@@ -12,6 +12,7 @@ CherrygroveCity_MapScripts:
 
 	def_callbacks
 	callback MAPCALLBACK_NEWMAP, .FlyPoint
+	callback MAPCALLBACK_SPRITES, .VariableSpritesCallback
 
 .DummyScene0:
 	end
@@ -23,20 +24,23 @@ CherrygroveCity_MapScripts:
 	setflag ENGINE_FLYPOINT_CHERRYGROVE
 	endcallback
 
-CherrygroveGuideGentSceneNorth:
-	showemote EMOTE_SHOCK, CHERRYGROVECITY_GRAMPS, 15
-	sjump CherrygroveCityGuideGent
-CherrygroveGuideGentSceneSouth:
-	showemote EMOTE_SHOCK, CHERRYGROVECITY_GRAMPS, 15
-	applymovement PLAYER, MandatoryGuideGentMovementSouth
+.VariableSpritesCallback:
+	variablesprite SPRITE_COOL_DUDE_27_COOLTRAINER_M, SPRITE_COOL_DUDE
+	variablesprite SPRITE_BUG_CATCHER_27_FISHER, SPRITE_BUG_CATCHER
+	endcallback
+
 CherrygroveCityGuideGent:
-	playmusic MUSIC_SHOW_ME_AROUND
 	faceplayer
 	opentext
 	writetext GuideGentIntroText
+	yesorno
+	iffalse .No
+	sjump .Yes
 .Yes:
+	writetext GuideGentTourText1
 	waitbutton
 	closetext
+	playmusic MUSIC_SHOW_ME_AROUND
 	follow CHERRYGROVECITY_GRAMPS, PLAYER
 	applymovement CHERRYGROVECITY_GRAMPS, GuideGentMovement1
 	opentext
@@ -83,10 +87,7 @@ CherrygroveCityGuideGent:
 	applymovement CHERRYGROVECITY_GRAMPS, GuideGentMovement6
 	playsound SFX_ENTER_DOOR
 	disappear CHERRYGROVECITY_GRAMPS
-	variablesprite SPRITE_GUIDE_GENT, SPRITE_RATTATA_OVERWORLD
-	special LoadUsedSpritesGFX
 	clearevent EVENT_GUIDE_GENT_VISIBLE_IN_CHERRYGROVE
-	setscene SCENE_CHERRYGROVECITY_NOTHING
 	waitsfx
 	end
 
@@ -267,11 +268,6 @@ CherrygroveCityPokecenterSign:
 CherrygroveCityMartSign:
 	jumpstd MartSignScript
 
-MandatoryGuideGentMovementSouth:
-	step LEFT
-	turn_head UP
-	step_end
-
 GuideGentMovement1:
 	step LEFT
 	step LEFT
@@ -379,10 +375,9 @@ GuideGentIntroText:
 	line "one is a rookie"
 	cont "at some point!"
 
-	para "I can teach you a"
-	line "few things."
-
-	para "Follow me!"
+	para "If you'd like, I"
+	line "can teach you a"
+	cont "few things."
 	done
 
 GuideGentTourText1:
@@ -595,8 +590,6 @@ CherrygroveCity_MapEvents:
 	def_coord_events
 	coord_event 33,  6, SCENE_CHERRYGROVECITY_MEET_RIVAL, CherrygroveSilverSceneNorth
 	coord_event 33,  7, SCENE_CHERRYGROVECITY_MEET_RIVAL, CherrygroveSilverSceneSouth
-	coord_event 33,  6, SCENE_CHERRYGROVECITY_GUIDE_GENT, CherrygroveGuideGentSceneNorth
-	coord_event 33,  7, SCENE_CHERRYGROVECITY_GUIDE_GENT, CherrygroveGuideGentSceneSouth
 
 	def_bg_events
 	bg_event 30,  8, BGEVENT_READ, CherrygroveCitySign
@@ -605,8 +598,8 @@ CherrygroveCity_MapEvents:
 	bg_event 30,  3, BGEVENT_READ, CherrygroveCityPokecenterSign
 
 	def_object_events
-	object_event 32,  6, SPRITE_GUIDE_GENT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CherrygroveCityGuideGent, EVENT_GUIDE_GENT_IN_HIS_HOUSE
+	object_event 32,  6, SPRITE_GRAMPS, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, CherrygroveCityGuideGent, EVENT_GUIDE_GENT_IN_HIS_HOUSE
 	object_event 39,  6, SPRITE_SILVER_NEWBARK, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, ObjectEvent, EVENT_RIVAL_CHERRYGROVE_CITY
-	object_event 27, 12, SPRITE_POKEFAN_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CherrygroveTeacherScript, -1
+	object_event 27, 12, SPRITE_POKEFAN_F, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CherrygroveTeacherScript, -1
 	object_event 23,  7, SPRITE_YOUNGSTER, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 1, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, CherrygroveYoungsterScript, -1
-	object_event  7, 12, SPRITE_FAT_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, MysticWaterGuy, -1
+	object_event  7, 12, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_BLUE, OBJECTTYPE_SCRIPT, 0, MysticWaterGuy, -1

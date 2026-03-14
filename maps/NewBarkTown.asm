@@ -10,6 +10,7 @@ NewBarkTown_MapScripts:
 
 	def_callbacks
 	callback MAPCALLBACK_NEWMAP, .FlyPoint
+	callback MAPCALLBACK_SPRITES, .VariableSpritesCallback
 
 .DummyScene0:
 	end
@@ -21,6 +22,18 @@ NewBarkTown_MapScripts:
 	setflag ENGINE_FLYPOINT_NEW_BARK
 	clearevent EVENT_FIRST_TIME_BANKING_WITH_MOM
 	endcallback
+
+.VariableSpritesCallback:
+	variablesprite SPRITE_COOL_DUDE_27_COOLTRAINER_M, SPRITE_COOL_DUDE
+	variablesprite SPRITE_BUG_CATCHER_27_FISHER, SPRITE_BUG_CATCHER
+	endcallback
+
+NewBarkTownLoadSpriteScript:
+	readvar VAR_FACING
+	ifnotequal LEFT, .endscript
+	special LoadUsedWalkingSpritesGFX
+.endscript
+	end
 
 NewBarkTown_TeacherStopsYouScene1:
 	playmusic MUSIC_MOM
@@ -291,6 +304,10 @@ NewBarkTown_MapEvents:
 	def_coord_events
 	coord_event  1,  8, SCENE_DEFAULT, NewBarkTown_TeacherStopsYouScene1
 	coord_event  1,  9, SCENE_DEFAULT, NewBarkTown_TeacherStopsYouScene2
+	coord_event 17,  6, -1, NewBarkTownLoadSpriteScript
+	coord_event 17,  7, -1, NewBarkTownLoadSpriteScript
+	coord_event 17,  8, -1, NewBarkTownLoadSpriteScript
+	coord_event 17,  9, -1, NewBarkTownLoadSpriteScript
 
 	def_bg_events
 	bg_event  8,  8, BGEVENT_READ, NewBarkTownSign
