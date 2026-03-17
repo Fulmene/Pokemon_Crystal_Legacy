@@ -140,4 +140,6 @@ OverworldSprites:
 	overworld_sprite ArianaSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	overworld_sprite EusineSpriteGFX, 12, WALKING_SPRITE, PAL_OW_BLUE
 	overworld_sprite ExecutiveMSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
+	overworld_sprite BuenaSpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
+	overworld_sprite MarySpriteGFX, 12, WALKING_SPRITE, PAL_OW_RED
 	assert_table_length NUM_OVERWORLD_SPRITES

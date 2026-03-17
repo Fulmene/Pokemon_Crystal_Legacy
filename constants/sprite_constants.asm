@@ -135,6 +135,8 @@
 	const SPRITE_ARIANA ; 84
 	const SPRITE_EUSINE ; 84
 	const SPRITE_EXECUTIVE_M ; 85
+	const SPRITE_BUENA ; 86
+	const SPRITE_MARY ; 87
 NUM_OVERWORLD_SPRITES EQU const_value - 1
 
 ; SpriteMons indexes (see data/sprites/sprite_mons.asm)
